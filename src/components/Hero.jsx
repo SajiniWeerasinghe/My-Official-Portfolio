@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react';
 import heroImg from '../assets/hero.jpg';
-import cvFile from '/Sajini-Weerasinghe-CV.pdf';
 
 const Hero = () => {
   const typedRef = useRef(null);
@@ -85,7 +84,7 @@ const Hero = () => {
           </a>
         </div>
 
-        <a href={cvFile} download="Sajini-Weerasinghe-CV" className="btn">
+        <a href="/Sajini-Weerasinghe-CV.pdf" download="Sajini-Weerasinghe-CV.pdf" className="btn">
           Download CV
         </a>
       </div>
