@@ -80,6 +80,12 @@ const projects = [
     alt: 'sweetella-ui',
     github: 'https://www.figma.com/design/Ie5q4CissuwfnX3laCwwNj/Sweetella?node-id=0-1&t=Ny71RrZjxDhTmhwC-1',
   },
+  {
+    category: 'UI/UX',
+    img: p14,
+    alt: 'nihongo-ui',
+    github: 'https://www.figma.com/design/pgia6zG9eCYLRk0BYT34S8/NihonGo---Japanese-Language-Learning-App?node-id=0-1&t=UyRzsGWVDeq1wJty-1',
+  },
 
 ];
 
