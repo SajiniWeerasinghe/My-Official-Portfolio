@@ -190,10 +190,11 @@ const Resume = () => {
                   <i className="bx bxs-school" />
                 </div>
                 <div className="edu-card-body">
-                  <span className="edu-year">2011 – 2019</span>
+                  <span className="edu-year">2011 – 2020</span>
                   <h3>G.C.E. Advanced Level Examination</h3>
                   <p className="edu-place">R/Gankanda Central College, Pelmadulla</p>
-                  <p className="edu-desc">Physical Sciences Stream – 3B&apos;s</p>
+                  <p className="edu-desc">Physical Science Stream <br></br> Combined Mathematics – B | Chemistry - B | Physics – B
+                  </p>
                 </div>
               </div>
             </div>
