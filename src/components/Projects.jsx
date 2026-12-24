@@ -10,6 +10,7 @@ import p10 from '../assets/p10.png';
 import p11 from '../assets/p11.png';
 import p12 from '../assets/p12.png';
 import p13 from '../assets/p13.png';
+import p14 from '../assets/p14.png';
 
 const categories = ['Web Development', 'UI/UX', 'Automation', 'AI & ML'];
 
