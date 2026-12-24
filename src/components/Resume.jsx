@@ -214,6 +214,29 @@ const Resume = () => {
                   <span className="edu-year">Aug 2025 – Feb 2026</span>
                   <h3>Software Engineering Intern</h3>
                   <p className="edu-place">Atlato Pty Ltd, Australia</p>
+                  <p ><br></br>
+                    • Developed and maintained frontend application features using Angular and
+                    TypeScript.
+
+                    <br></br>
+                    • Integrated REST APIs and implemented dashboards, CRUD operations, and role
+                    based functionality.
+
+
+                    <br></br>
+                    • Participated in testing, debugging, code reviews, and technical documentation.
+
+                    <br></br>
+                    • Collaborated with team members using Jira, Confluence, Bitbucket, and Microsoft
+                    Teams.
+
+                    <br></br>
+                    • Gained practical experience applying software engineering concepts in a
+                    professional environment.
+
+                    <br></br>
+                    • Strengthened communication, teamwork, problem-solving, and technical
+                    explanation skills.</p>
                 </div>
               </div>
               <div className="edu-card">
@@ -224,6 +247,20 @@ const Resume = () => {
                   <span className="edu-year">Aug 2026 – Nov 2026</span>
                   <h3>Freelance AI Associate</h3>
                   <p className="edu-place">Innodata Inc.</p>
+                  <p>
+                    • Performed AI data annotation and labeling tasks to support AI model training and
+                    development.
+                    <br></br>
+                    • Reviewed and labeled datasets according to project-specific guidelines and
+                    instructions.
+
+                    <br></br>
+                    • Maintained accuracy and consistency while handling structured data annotation
+                    tasks.
+
+                    <br></br>
+                    • Contributed to AI data quality through careful evaluation and adherence to quality
+                    standards. Adapted to different project requirements and annotation workflows</p>
                 </div>
               </div>
             </div>
