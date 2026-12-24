@@ -193,7 +193,7 @@ const Resume = () => {
                   <span className="edu-year">2011 – 2020</span>
                   <h3>G.C.E. Advanced Level Examination</h3>
                   <p className="edu-place">R/Gankanda Central College, Pelmadulla</p>
-                  <p className="edu-desc">Physical Science Stream <br></br> Combined Mathematics – B | Chemistry - B | Physics – B
+                  <p className="edu-desc">Physical Science Stream <br></br></p><p> Combined Mathematics – B | Chemistry - B | Physics – B
                   </p>
                 </div>
               </div>
