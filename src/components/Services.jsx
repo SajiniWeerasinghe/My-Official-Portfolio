@@ -13,15 +13,15 @@ const services = [
   },
   {
     icon: 'bx bx-desktop',
-    title: 'Frontend Developer',
-    desc: 'Crafting visually stunning, smooth, and highly interactive interfaces focused on user experience.',
-    tag: 'UI / UX',
+    title: 'AI Data Annotation & Evaluation',
+    desc: 'Performing AI data annotation, labeling, evaluation, and quality-focused tasks to support ML model improvement.',
+    tag: 'AI & Data',
   },
   {
     icon: 'bx bx-code',
-    title: 'Open Source Contribution',
-    desc: 'Actively collaborating on community-driven open-source projects, tools, and developer utilities.',
-    tag: 'Open Source',
+    title: 'Graphic Design & UI/UX',
+    desc: 'Designing engaging graphics, social media creatives, and user-friendly digital interfaces.',
+    tag: ' Design',
   },
   {
     icon: 'bx bx-pencil',

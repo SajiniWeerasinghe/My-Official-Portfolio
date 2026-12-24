@@ -179,7 +179,7 @@ const Resume = () => {
                   <i className="bx bxs-graduation" />
                 </div>
                 <div className="edu-card-body">
-                  <span className="edu-year">2022 – Present</span>
+                  <span className="edu-year">2022 – 2026</span>
                   <h3>BSc (Hons) in Software Engineering</h3>
                   <p className="edu-place">Sabaragamuwa University of Sri Lanka</p>
                   <p className="edu-desc">Studies at Faculty of Computing</p>
@@ -215,7 +215,18 @@ const Resume = () => {
                   <p className="edu-place">Atlato Pty Ltd, Australia</p>
                 </div>
               </div>
+              <div className="edu-card">
+                <div className="edu-card-icon">
+                  <i className="bx bxs-briefcase" />
+                </div>
+                <div className="edu-card-body">
+                  <span className="edu-year">Aug 2026 – Nov 2026</span>
+                  <h3>Freelance AI Associate</h3>
+                  <p className="edu-place">Innodata Inc.</p>
+                </div>
+              </div>
             </div>
+
           </div>
 
           {/* Skills */}

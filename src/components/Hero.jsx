@@ -12,9 +12,11 @@ const Hero = () => {
           strings: [
             'Sajini Weerasinghe',
             'Web Developer',
-            'Frontend Developer',
-            'Software Engineer',
-            'Content Writer',
+            'Content Creator',
+            'Researcher',
+            'Volunteer',
+
+
           ],
           typeSpeed: 70,
           backSpeed: 50,
@@ -64,7 +66,8 @@ const Hero = () => {
         <h1>
           <span className="multiple-text"> </span>
         </h1>
-        <p>I'm an aspiring software engineer. I love writing about technology and programming.</p>
+        <p>I am an enthusiastic and self-motivated individual with a strong academic foundation in Software Engineering.
+        </p>
 
         <div className="social-media">
           <a href="https://www.facebook.com/share/1YYedMutSN/" target="_blank" rel="noopener noreferrer">
